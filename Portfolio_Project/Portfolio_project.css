@@ -1,0 +1,155 @@
+ *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        .f-nav{
+            display: flex;
+            justify-content: space-around;
+            background-color: hsl(197.14deg 18.58% 22.16%); 
+            color: white;
+            /* height: 60px; */
+        }
+
+       .f-nav div {
+        display: flex;
+        align-items: center;
+        /* height: 30px; */
+        /* padding: 12px; */
+       }
+
+       .f-nav div a {
+        color: white;
+       }
+       
+       i {
+        margin-right:10px ;
+        display: flex;
+        gap: 20px;
+       }
+
+       .left i {
+        background-color: hsl(140deg 67.59% 50.39%);
+        padding: 10px 30px 10px 10px;
+
+       }
+        
+        .left p {
+            display: inline-block;
+            font-size: 13px;
+        }
+
+        .right {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .right button {
+            background-color: hsl(140deg 67.59% 50.39%);
+            border: none;
+            color: black;
+            text-align: center;
+            padding: 10px 30px 10px 10px;
+        }
+        .right i{
+
+            gap: 20px;
+            border-left: 1px solid gainsboro;
+            padding: 10px 25px 10px 10px;
+            margin: 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 200px;
+            align-items: center;
+            background-color: hsl(160deg 12% 4.9%);
+            color: white;
+            border-bottom: 1px solid #333;
+            padding: 0 100px; 
+            height: 70px;    
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 35px;
+            padding: 20px;
+            font-size: 13px;
+            margin-bottom: 0px;
+        }
+
+        .navbar ul i {
+            margin: 0;
+        }
+       
+        input {
+            border: 2px solid hsl(140deg 67.59% 50.39%);
+            padding: 5px 20px;
+            border-radius: 3px;
+            background-color: transparent;
+            color: white;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: gray;
+            border-top: 3px solid white;
+            border-bottom: 2px solid black;
+            /* height: 100%; */
+        }
+        
+        .text h1 {
+            margin-bottom: 20px;
+            color: white;
+             font-family: "Oswald", sans-serif;
+             font-size: 80px;
+             line-height: 1.2;
+             letter-spacing: 0  ;
+        }
+
+        h1 span {
+            color: hsl(139.19deg 68.25% 50.59%);
+             font-family: "Oswald", sans-serif;
+        }
+        
+        .text p {
+            margin-bottom: 20px;
+            color: white;
+            border-left: 3px solid green;
+            border-radius: 2px;
+            padding-left: 10px;
+            /* margin: 10px 20px; */
+        }
+        
+        .text button {
+            margin-bottom: 20px;
+            color: white;
+            background-color:hsl(139.19deg 68.25% 50.59%) ;
+            border: none;
+            border-radius: 3px;
+            padding: 15px 15px;
+            font-size: x-small;
+            cursor: pointer;
+            
+        }
+
+        .text button i {
+            border: 1px solid white;
+            border-radius: 5px;
+            padding: 8px 8px;
+            background-color: white;
+            color: gray;
+            display: inline;
+
+        }
+        
+        div .png {
+            width: 625px;
+        }
